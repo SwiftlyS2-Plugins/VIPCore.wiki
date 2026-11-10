@@ -9,7 +9,19 @@ SwiftlyS2 permissions for as long as the player is VIP. **Kind: feature** — ke
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups):
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.flags": { "Permissions": "admin.kick, admin.slay" } } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.flags": {
+            "Permissions": "admin.kick, admin.slay"
+          }
+        }
+      }
+    }
+  }
+}
 ```
 
 | Setting | Default | Description |

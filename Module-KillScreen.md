@@ -9,7 +9,19 @@ A healthshot screen effect after each kill. **Kind: feature** — key `vip.kills
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups):
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.killscreen": { "Duration": 2 } } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.killscreen": {
+            "Duration": 2
+          }
+        }
+      }
+    }
+  }
+}
 ```
 
 | Setting | Default | Description |

@@ -9,7 +9,19 @@ Faster movement. **Kind: feature** — key `vip.speed`. Requires VIPCore 1.2.0+.
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups):
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.speed": { "Speed": 1.2 } } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.speed": {
+            "Speed": 1.2
+          }
+        }
+      }
+    }
+  }
+}
 ```
 
 | Setting | Default | Description |

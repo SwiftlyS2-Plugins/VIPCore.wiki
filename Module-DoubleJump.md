@@ -9,7 +9,19 @@ Extra jumps in mid-air. **Kind: feature** — key `vip.doublejump`. Requires VIP
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups):
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.doublejump": { "MaxJumps": 3 } } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.doublejump": {
+            "MaxJumps": 3
+          }
+        }
+      }
+    }
+  }
+}
 ```
 
 | Setting | Default | Description |

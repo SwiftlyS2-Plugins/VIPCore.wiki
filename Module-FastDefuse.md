@@ -9,7 +9,19 @@ Faster bomb defusing. **Kind: feature** — key `vip.fastdefuse`. Requires VIPCo
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups):
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.fastdefuse": { "Seconds": 3 } } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.fastdefuse": {
+            "Seconds": 3
+          }
+        }
+      }
+    }
+  }
+}
 ```
 
 | Setting | Default | Description |

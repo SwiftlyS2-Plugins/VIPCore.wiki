@@ -9,7 +9,20 @@ Auto bunnyhop: holding jump keeps the player hopping, and landing keeps their sp
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups):
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.bhop": { "Timer": 0, "MaxSpeed": 400 } } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.bhop": {
+            "Timer": 0,
+            "MaxSpeed": 400
+          }
+        }
+      }
+    }
+  }
+}
 ```
 
 | Setting | Default | Description |

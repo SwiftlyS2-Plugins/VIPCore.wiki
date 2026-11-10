@@ -9,7 +9,19 @@ Health back for damage dealt or for kills. **Kind: feature** — key `vip.vampir
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups):
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.vampirism": { "Percent": 20 } } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.vampirism": {
+            "Percent": 20
+          }
+        }
+      }
+    }
+  }
+}
 ```
 
 | Setting | Default | Description |

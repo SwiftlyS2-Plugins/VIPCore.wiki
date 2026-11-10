@@ -9,7 +9,20 @@ Speed and low gravity for VIPs still alive when the round ends, until the next r
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups):
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.round_end_abilities": { "SpeedModifier": 1.5, "GravityModifier": 0.25 } } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.round_end_abilities": {
+            "SpeedModifier": 1.5,
+            "GravityModifier": 0.25
+          }
+        }
+      }
+    }
+  }
+}
 ```
 
 | Setting | Default | Description |

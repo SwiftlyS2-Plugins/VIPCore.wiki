@@ -9,7 +9,20 @@ The player's name in colour in chat. **Kind: feature** — key `vip.chatcolor`. 
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups):
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.chatcolor": { "Global": "[gold]", "CT": "[lightblue]" } } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.chatcolor": {
+            "Global": "[gold]",
+            "CT": "[lightblue]"
+          }
+        }
+      }
+    }
+  }
+}
 ```
 
 | Setting | Default | Description |

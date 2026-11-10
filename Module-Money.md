@@ -9,7 +9,19 @@ Extra money at the end of every round. **Kind: feature** — key `vip.money`. Re
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups):
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.money": { "Money": "1000" } } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.money": {
+            "Money": "1000"
+          }
+        }
+      }
+    }
+  }
+}
 ```
 
 | Setting | Default | Description |

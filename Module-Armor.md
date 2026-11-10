@@ -9,7 +9,19 @@ Armor and a helmet on every spawn, except on pistol rounds. **Kind: feature** â€
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups):
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.armor": { "Armor": 100 } } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.armor": {
+            "Armor": 100
+          }
+        }
+      }
+    }
+  }
+}
 ```
 
 | Setting | Default | Description |

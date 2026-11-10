@@ -9,7 +9,17 @@ Hits don't slow the player down. **Kind: feature** — key `vip.endurance`. Requ
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups). No settings:
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.endurance": 1 } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.endurance": 1
+        }
+      }
+    }
+  }
+}
 ```
 
 Translations: English, Finnish, Russian, Ukrainian.

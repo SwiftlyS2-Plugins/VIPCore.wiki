@@ -9,7 +9,19 @@ The player model changes to a random colour at a steady pace while alive. **Kind
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups):
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.rainbowmodel": { "IntervalSeconds": 0.5 } } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.rainbowmodel": {
+            "IntervalSeconds": 0.5
+          }
+        }
+      }
+    }
+  }
+}
 ```
 
 | Setting | Default | Description |

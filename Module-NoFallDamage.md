@@ -9,5 +9,15 @@ No fall damage. **Kind: feature** — key `vip.nofalldamage`. Requires VIPCore 1
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups). No settings:
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.nofalldamage": 1 } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.nofalldamage": 1
+        }
+      }
+    }
+  }
+}
 ```

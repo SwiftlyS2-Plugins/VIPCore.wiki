@@ -9,7 +9,17 @@ A wider field of view. Players pick it on **Customize**: 90, the game's own, the
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups). No settings; the four choices are fixed:
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.fov": 1 } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.fov": 1
+        }
+      }
+    }
+  }
+}
 ```
 
 The choice is saved with [Cookies](https://github.com/SwiftlyS2-Plugins/Cookies) and applies while the player has the feature. Without it, the view goes back to 90; the choice is kept for later.

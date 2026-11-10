@@ -9,7 +9,17 @@ A tag before the player's name in chat, also shown as their scoreboard clan tag.
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups). The value is the list of tags:
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.tag": [ "[VIP]", "[gold][PRO]" ] } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.tag": [ "[VIP]", "[gold][PRO]" ]
+        }
+      }
+    }
+  }
+}
 ```
 
 - A tag may use the chat colours [VIP_ChatColor](Module-ChatColor#configuration) lists. The scoreboard shows the tag as written, markup included.

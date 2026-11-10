@@ -9,7 +9,17 @@ Flashbangs can't blind the player. **Kind: feature** — key `vip.antiflash`. Re
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups). The value isn't read: every VIP with the key is immune to all flashbangs.
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.antiflash": 0 } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.antiflash": 0
+        }
+      }
+    }
+  }
+}
 ```
 
 ---

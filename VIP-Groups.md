@@ -43,17 +43,28 @@ The Perks page lists a group's features in the order `Values` names them.
       "VIP": {
         "Weight": 10,
         "Values": {
-          "vip.health": { "Health": 120 },
-          "vip.armor": { "Armor": 100 },
+          "vip.health": {
+            "Health": 120
+          },
+          "vip.armor": {
+            "Armor": 100
+          },
           "vip.bhop": 1
         }
       },
       "PREMIUM": {
         "Weight": 20,
         "Values": {
-          "vip.health": { "Health": 150 },
-          "vip.armor": { "Armor": 100 },
-          "vip.bhop": { "Timer": 0, "MaxSpeed": 0 },
+          "vip.health": {
+            "Health": 150
+          },
+          "vip.armor": {
+            "Armor": 100
+          },
+          "vip.bhop": {
+            "Timer": 0,
+            "MaxSpeed": 0
+          },
           "vip.zeus": 1
         }
       }

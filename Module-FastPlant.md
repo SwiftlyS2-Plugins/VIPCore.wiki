@@ -9,7 +9,19 @@ Faster bomb planting. **Kind: feature** — key `vip.fastplant`. Requires VIPCor
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups):
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.fastplant": { "Multiplier": 0.25 } } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.fastplant": {
+            "Multiplier": 0.25
+          }
+        }
+      }
+    }
+  }
+}
 ```
 
 | Setting | Default | Description |

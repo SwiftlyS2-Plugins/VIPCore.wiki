@@ -9,7 +9,19 @@ More health on every spawn. **Kind: feature** — key `vip.health`. Requires VIP
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups):
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.health": { "Health": 120 } } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.health": {
+            "Health": 120
+          }
+        }
+      }
+    }
+  }
+}
 ```
 
 | Setting | Default | Description |

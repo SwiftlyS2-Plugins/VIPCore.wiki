@@ -65,8 +65,16 @@ In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups). These apply on save.
             "MaxUsesPerPlayerPerRound": 5,
             "GivePrimariesOnPistolRound": true,
             "AvailablePrimaryGuns": [
-              { "DisplayName": "AWP", "WeaponName": "weapon_awp", "Category": "Sniper" },
-              { "DisplayName": "AK-47", "WeaponName": "weapon_ak47", "Category": "Rifle" }
+              {
+                "DisplayName": "AWP",
+                "WeaponName": "weapon_awp",
+                "Category": "Sniper"
+              },
+              {
+                "DisplayName": "AK-47",
+                "WeaponName": "weapon_ak47",
+                "Category": "Rifle"
+              }
             ]
           }
         }

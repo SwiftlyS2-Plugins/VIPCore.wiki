@@ -9,7 +9,17 @@ Coloured smokes. **Kind: feature** — key `vip.smokecolor`. Requires VIPCore 1.
 In a group's `Values` in [`vip_groups.jsonc`](VIP-Groups). The value is the colour, `[red, green, blue]`, each `0`–`255`; `-1` rolls that part at random for each smoke:
 
 ```jsonc
-{ "vip_groups": { "Groups": { "VIP": { "Values": { "vip.smokecolor": [ 255, 0, 0 ] } } } } }
+{
+  "vip_groups": {
+    "Groups": {
+      "VIP": {
+        "Values": {
+          "vip.smokecolor": [ 255, 0, 0 ]
+        }
+      }
+    }
+  }
+}
 ```
 
 | Setup | Smoke |
