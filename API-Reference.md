@@ -180,6 +180,9 @@ public static class VipMenuIds
     public const string Users = "vipcore.users";
     public const string UsersList = "vipcore.users.list";
     public const string Grant = "vipcore.grant";
+    public const string GrantGroup = "vipcore.grant.group";      // Grant VIP's later steps; Requires VIPCore 1.4.0+
+    public const string GrantLength = "vipcore.grant.length";
+    public const string GrantScope = "vipcore.grant.scope";
 }
 ```
 
@@ -203,10 +206,10 @@ Every row of VIPCore's pages carries a record as its component `Tag`, so a custo
 | `VipOptionRow(string FeatureKey, VipFeatureOption Option, bool Selected)` | One choice |
 | `VipUserRow(VipUserInfo User, bool Selected)` | A VIP on VIP users |
 | `VipGrantRow(VipGrant Grant, bool Expanded)` | One of the selected VIP's grants |
-| `VipLengthRow(TimeSpan? Length, bool Selected, VipGrant? Extends = null)` | A length to grant, null = permanent; with `Extends`, a step that extends that grant |
-| `VipPlayerRow(ulong SteamId, string Name, string? Team, string? Group, bool Selected)` | A player to grant to. `Team` is `T`, `CT` or `SPEC` |
-| `VipGroupRow(VipGroupInfo Group, bool Selected)` | A group to grant |
-| `VipScopeRow(bool Global, bool Selected)` | Where a grant applies |
+| `VipLengthRow(TimeSpan? Length, bool Selected, VipGrant? Extends = null)` | A length to grant on `vipcore.grant.length`, null = permanent; with `Extends`, a step that extends that grant |
+| `VipPlayerRow(ulong SteamId, string Name, string? Team, string? Group, bool Selected)` | A player to grant to, on Grant VIP's first page. `Team` is `T`, `CT` or `SPEC` |
+| `VipGroupRow(VipGroupInfo Group, bool Selected)` | A group to grant, on `vipcore.grant.group` |
+| `VipScopeRow(bool Global, bool Selected)` | Where a grant applies, on `vipcore.grant.scope`; selecting one grants it |
 | `VipActionRow(VipAction Action, VipGrant? Grant = null)` | An action, or a page's summary line |
 
 ```csharp

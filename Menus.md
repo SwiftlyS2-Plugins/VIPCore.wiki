@@ -14,7 +14,7 @@ VIP                        !vip
 ├─ VIP users (N)             every VIP this server sees                   !vip_manage   (vipcore.manage)
 │  ├─ All (N)
 │  └─ <group> (N)            the VIPs holding that group
-└─ Grant VIP                 player, group, scope and length              (vipcore.manage)
+└─ Grant VIP                 player, then group, length and scope         (vipcore.manage)
 ```
 
 A row appears only for players who can use it. Module pages sit after Customize.
@@ -53,7 +53,7 @@ Choices are kept with [Cookies](https://github.com/SwiftlyS2-Plugins/Cookies), s
 | `+1 day`, `+1 week`, `+1 month`, `+3 months`, `+1 year` | Extend that grant. Off for a permanent grant |
 | Make permanent | |
 | Remove | Remove that grant |
-| Add group | Open Grant VIP for this player |
+| Add group | Open Grant VIP for this player, at the group step |
 | Remove all | Remove all the player's grants |
 | `<name> - <groups>, <expiry>` | A VIP. Select to show their grants |
 
@@ -63,17 +63,18 @@ A month is 30 days, a year 365. Every action is checked against `vipcore.manage`
 
 ## Grant VIP
 
-| Row | Shows |
-|-----|-------|
-| Name or SteamID | Search. Select it, then type in chat. A full SteamID64 finds a player who is offline |
-| `<player>` | Online players matching the search |
-| `<group>` | The configured groups, lightest first |
-| This server, All servers | Scope. Default **All servers** — [Database](Database#local-and-global-grants) |
-| Lengths, Permanent | How long. Default **1 month** |
-| Summary | `<player> -> <group>, <scope>, <length>` |
-| Grant VIP | Grant it |
+One choice a page. Selecting a row opens the next page; **Back** returns to the one before.
 
-The chosen row of each set ends in ` *`. The lengths follow [`TimeMode`](Configuration#vip):
+| Page | Title | Rows |
+|------|-------|------|
+| Player | Grant VIP | The players online, by name. Bots are left out |
+| Group | `Group for <player>` | The configured groups, lightest first |
+| Length | `<group> for <player>` | The lengths, then Permanent |
+| Scope | `<group> for <player>, <length>` | This server, All servers. Selecting one grants the VIP — [Database](Database#local-and-global-grants) |
+
+After a grant, the menu returns to the player list, or to VIP users when it started from **Add group**. An offline player who already holds VIP is reached through **Add group** on VIP users; anyone else offline, with [`!vip_adduser` or `!vip_addglobal`](Commands).
+
+The lengths follow [`TimeMode`](Configuration#vip):
 
 | `TimeMode` | Lengths |
 |------------|---------|
@@ -95,7 +96,7 @@ Change them in SwiftlyS2's `configs/menus/menus.jsonc` (template: `menus.example
 | `"core.menu"` | Every menu |
 | A menu id, such as `"vipcore.perks"` | That menu |
 
-VIPCore's ids: `vipcore.hub`, `vipcore.perks`, `vipcore.customize`, `vipcore.users`, `vipcore.users.list`, `vipcore.users.list.<group>`, `vipcore.grant`. VIP_GunMenu's page is `vipcore.gun-menu`.
+VIPCore's ids: `vipcore.hub`, `vipcore.perks`, `vipcore.customize`, `vipcore.users`, `vipcore.users.list`, `vipcore.users.list.<group>`, `vipcore.grant`, `vipcore.grant.group`, `vipcore.grant.length`, `vipcore.grant.scope`. VIP_GunMenu's page is `vipcore.gun-menu`.
 
 Keys work with the `Buttons` input method. With `Chat`, players type `!1`, `!2`, …
 
